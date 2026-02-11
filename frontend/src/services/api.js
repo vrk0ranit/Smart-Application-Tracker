@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const api = axios.create({
-  baseURL: "https://smart-application-tracker-1.onrender.com/api",
+  baseURL: "https://smart-application-tracker-3.onrender.com/api",
 });
 
 api.interceptors.request.use((req) => {
